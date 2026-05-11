@@ -1,5 +1,5 @@
 -r ../shared_py/requirements.txt
-fal-client>=0.5
+fal-client>=1.0.0
 # numpy is a transitive dep of rembg/onnxruntime but the image_processor uses
 # it directly for the screen-print interior-whitespace pass — pin it explicitly.
 numpy>=1.26
