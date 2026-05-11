@@ -1,5 +1,5 @@
 pydantic[email]>=2.5
-pydantic-settings>=2.1
+pydantic-settings>=2.14.1
 supabase>=2.3
 structlog>=24.1
 anthropic>=0.40
