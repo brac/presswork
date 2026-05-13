@@ -46,7 +46,7 @@
   "devDependencies": {
     "@types/async-retry": "^1.4.8",
     "@types/node": "^20.0.0",
-    "msw": "^2.0.0",
+    "msw": "^2.14.6",
     "vitest": "^1.0.0"
   }
 }
