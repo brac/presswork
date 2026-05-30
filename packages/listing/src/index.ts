@@ -2,6 +2,8 @@ import { getDb, getLogger } from "@presswork/shared";
 import { claimNextDesignPackage } from "./poller.js";
 import { publishOne, resumePublish } from "./publisher.js";
 
+export { resumePublish } from "./publisher.js";
+
 async function fetchTrendBrief(db: ReturnType<typeof getDb>, trendBriefId: string) {
   const { data, error } = await db
     .from("trend_briefs")
