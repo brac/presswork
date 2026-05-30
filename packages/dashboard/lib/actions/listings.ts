@@ -21,7 +21,7 @@ import {
   renderMockup,
   DynamicMockupsApiError,
 } from "@presswork/shared";
-import { resumePublish } from "@presswork/listing";
+import { resumePublish } from "@presswork/listing/publish";
 import { serviceClient } from "@/lib/supabase/server";
 import { requireOwnerEmail } from "@/lib/auth";
 

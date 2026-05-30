@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build:deps": "tsc -b ../shared ../listing",
+    "predev": "npm run build:deps",
+    "prebuild": "npm run build:deps",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

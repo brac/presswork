@@ -6,8 +6,12 @@
   "types": "./src/index.ts",
   "exports": {
     ".": {
-      "import": "./src/index.ts",
+      "import": "./dist/index.js",
       "types": "./src/index.ts"
+    },
+    "./publish": {
+      "import": "./dist/publish.js",
+      "types": "./src/publish.ts"
     }
   },
   "scripts": {
